@@ -105,6 +105,9 @@ plugin.tx_rkwevents {
         # cat=plugin.tx_rkwevents; type=boolean; label=Register show newsletter checkbox
         showNewsletterCheckbox = 0
 
+        # cat=plugin.tx_rkwevents; type=boolean; label=Register show tax fields (VAT ID and Leitweg-ID)
+        showTaxFields = 0
+
         costs {
             red {
                 hint {
