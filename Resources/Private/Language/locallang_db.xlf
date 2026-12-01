@@ -587,6 +587,12 @@
 			<trans-unit id="tx_rkwevents_domain_model_eventreservation.cancel_reg_hash" approved="yes">
 				<source>Cancel register hash</source>
 			</trans-unit>
+			<trans-unit id="tx_rkwevents_domain_model_eventreservation.vat_id" approved="yes">
+				<source>VAT ID (or tax number)</source>
+			</trans-unit>
+			<trans-unit id="tx_rkwevents_domain_model_eventreservation.leitweg_id" approved="yes">
+				<source>Routing ID (Leitweg-ID)</source>
+			</trans-unit>
 
 
 			<!-- tx_rkwevents_domain_model_eventreservationaddperson -->

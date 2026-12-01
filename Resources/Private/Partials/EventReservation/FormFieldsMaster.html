@@ -100,6 +100,32 @@
         />
 	</div>
 
+    <f:if condition="{settings.showTaxFields}">
+        <div class="form__field width50">
+            <label class="form-label" for="tx_rkwevents_pi1_vatId">
+                <f:translate key="tx_rkwevents_domain_model_eventreservation.vatId" />
+                <f:render partial="LabelSuffix" arguments="{field: 'vatId', mandatoryFields: settings.mandatoryFields.eventReservationMainPerson}" />
+            </label>
+            <f:form.textfield
+                id="tx_rkwevents_pi1_vatId"
+                property="vatId"
+                value="{newEventReservation.vatId}"
+            />
+        </div>
+
+        <div class="form__field width50">
+            <label class="form-label" for="tx_rkwevents_pi1_leitwegId">
+                <f:translate key="tx_rkwevents_domain_model_eventreservation.leitwegId" />
+                <f:render partial="LabelSuffix" arguments="{field: 'leitwegId', mandatoryFields: settings.mandatoryFields.eventReservationMainPerson}" />
+            </label>
+            <f:form.textfield
+                id="tx_rkwevents_pi1_leitwegId"
+                property="leitwegId"
+                value="{newEventReservation.leitwegId}"
+            />
+        </div>
+    </f:if>
+
 
     <div class="form__field width50">
         <label class="form-label" for="tx_rkwevents_pi1_phone">

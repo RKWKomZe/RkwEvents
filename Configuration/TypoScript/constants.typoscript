@@ -105,6 +105,9 @@ plugin.tx_rkwevents {
         # cat=plugin.tx_rkwevents; type=boolean; label=Register show newsletter checkbox
         showNewsletterCheckbox = 0
 
+        # cat=plugin.tx_rkwevents; type=boolean; label=Register show tax fields (VAT ID and Leitweg-ID)
+        showTaxFields = 0
+
         costs {
             red {
                 hint {
@@ -225,7 +228,7 @@ plugin.tx_rkwevents {
 
 		mandatoryFields {
 
-			# cat=plugin.tx_rkwevents; type=string; label=Mandatory fields for registration of main person. Comma separated lists with property names (e.g. salutation, firstName, lastName, address, zip, city, email)
+			# cat=plugin.tx_rkwevents; type=string; label=Mandatory fields for registration of main person. Comma separated lists with property names (e.g. salutation, firstName, lastName, company, vatId, leitwegId, address, zip, city, email)
 			eventReservationMainPerson =
 
 			# cat=plugin.tx_rkwevents; type=string; label=Mandatory fields for registration of additional persons. Comma separated lists with property names (e.g. salutation, firstName, lastName, address, zip, city, email)

@@ -296,6 +296,7 @@ plugin.tx_rkwevents {
         defaultLanguageKey = {$plugin.tx_rkwevents.settings.defaultLanguageKey}
         hideMap = {$plugin.tx_rkwevents.settings.hideMap}
         showNewsletterCheckbox = {$plugin.tx_rkwevents.settings.showNewsletterCheckbox}
+        showTaxFields = {$plugin.tx_rkwevents.settings.showTaxFields}
 
         disableInternalRegistration = {$plugin.tx_rkwevents.settings.disableInternalRegistration}
 

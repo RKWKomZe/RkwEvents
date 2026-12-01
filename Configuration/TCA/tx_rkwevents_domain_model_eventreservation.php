@@ -15,11 +15,11 @@ return [
 		'delete' => 'deleted',
 		'enablecolumns' => [
 		],
-		'searchFields' => 'event,remark,add_person,fe_user,reservation_reference, salutation,first_name,last_name,company,company_role,address,zip,city,phone,mobile,email,server_host,show_pid,participate_dinner,participate_meeting,subscribe_newsletter,revocation_consent,custom_field,cancel_reg_hash',
+		'searchFields' => 'event,remark,add_person,fe_user,reservation_reference, salutation,first_name,last_name,company,company_role,vat_id,leitweg_id,address,zip,city,phone,mobile,email,server_host,show_pid,participate_dinner,participate_meeting,subscribe_newsletter,revocation_consent,custom_field,cancel_reg_hash',
 		'iconfile' => 'EXT:rkw_events/Resources/Public/Icons/tx_rkwevents_domain_model_eventreservation.gif'
 	],
 	'types' => [
-		'1' => ['showitem' => 'event, fe_user, reservation_reference, salutation, first_name, last_name, company, company_role, address, zip, city, phone, mobile, email, remark, add_person, server_host, show_pid, participate_dinner, participate_meeting, subscribe_newsletter, revocation_consent, custom_field, cancel_reg_hash, workshop_register'],
+		'1' => ['showitem' => 'event, fe_user, reservation_reference, salutation, first_name, last_name, company, company_role, vat_id, leitweg_id, address, zip, city, phone, mobile, email, remark, add_person, server_host, show_pid, participate_dinner, participate_meeting, subscribe_newsletter, revocation_consent, custom_field, cancel_reg_hash, workshop_register'],
 	],
 	'palettes' => [
 		'1' => ['showitem' => ''],
@@ -145,6 +145,24 @@ return [
         'company_role' => [
             'exclude' => 0,
             'label' => 'LLL:EXT:rkw_events/Resources/Private/Language/locallang_db.xlf:tx_rkwevents_domain_model_eventreservationaddress.company_role',
+            'config' => [
+                'type' => 'input',
+                'size' => 30,
+                'eval' => 'trim'
+            ],
+        ],
+        'vat_id' => [
+            'exclude' => 0,
+            'label' => 'LLL:EXT:rkw_events/Resources/Private/Language/locallang_db.xlf:tx_rkwevents_domain_model_eventreservation.vat_id',
+            'config' => [
+                'type' => 'input',
+                'size' => 30,
+                'eval' => 'trim'
+            ],
+        ],
+        'leitweg_id' => [
+            'exclude' => 0,
+            'label' => 'LLL:EXT:rkw_events/Resources/Private/Language/locallang_db.xlf:tx_rkwevents_domain_model_eventreservation.leitweg_id',
             'config' => [
                 'type' => 'input',
                 'size' => 30,

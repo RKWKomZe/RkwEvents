@@ -60,6 +60,10 @@ class EventReservationValidator extends \TYPO3\CMS\Extbase\Validation\Validator\
 
             foreach ($mandatoryFieldsMainPerson as $field) {
 
+                if (in_array($field, ['vatId', 'leitwegId']) && empty($this->settings['showTaxFields'])) {
+                    continue;
+                }
+
                 $getter = 'get' . ucfirst($field);
                 if (method_exists($newEventReservation, $getter)) {
 

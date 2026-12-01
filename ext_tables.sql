@@ -334,6 +334,8 @@ CREATE TABLE tx_rkwevents_domain_model_eventreservation
 	last_name           varchar(255) DEFAULT '' NOT NULL,
 	company             varchar(255) DEFAULT '' NOT NULL,
 	company_role        varchar(255) DEFAULT '' NOT NULL,
+	vat_id              varchar(255) DEFAULT '' NOT NULL,
+	leitweg_id          varchar(255) DEFAULT '' NOT NULL,
 	address             varchar(255) DEFAULT '' NOT NULL,
 	zip                 varchar(255) DEFAULT '' NOT NULL,
 	city                varchar(255) DEFAULT '' NOT NULL,

@@ -47,7 +47,9 @@
 </f:if>{reservation.firstName} {reservation.lastName} <f:if condition="{frontendUser}">({frontendUser.username})</f:if>
 {reservation.address}
 {reservation.zip} {reservation.city}
-<f:if condition="{reservation.phone}"><postmaster:email.translate key="partials_email_details.phone" languageKey="{language}" extensionName="rkwEvents" />: {reservation.phone}</f:if>
+<f:if condition="{reservation.vatId}"><postmaster:email.translate key="partials_email_details.vatId" languageKey="{language}" extensionName="rkwEvents" />: {reservation.vatId}
+</f:if><f:if condition="{reservation.leitwegId}"><postmaster:email.translate key="partials_email_details.leitwegId" languageKey="{language}" extensionName="rkwEvents" />: {reservation.leitwegId}
+</f:if><f:if condition="{reservation.phone}"><postmaster:email.translate key="partials_email_details.phone" languageKey="{language}" extensionName="rkwEvents" />: {reservation.phone}</f:if>
 <f:if condition="{reservation.mobile}"><postmaster:email.translate key="partials_email_details.mobile" languageKey="{language}" extensionName="rkwEvents" />: {reservation.mobile}</f:if>
 <f:if condition="{reservation.remark}">
 <postmaster:email.translate key="partials_email_details.reservationRemarks" languageKey="{language}" extensionName="rkwEvents" />:
@@ -192,6 +194,14 @@
 				{reservation.address}<br/>
 				{reservation.zip} {reservation.city}<br/>
 			</p>
+            <f:if condition="{reservation.vatId}">
+                <strong><postmaster:email.translate key="partials_email_details.vatId" languageKey="{language}" extensionName="rkwEvents" /></strong>: {reservation.vatId}
+                <br/>
+            </f:if>
+            <f:if condition="{reservation.leitwegId}">
+                <strong><postmaster:email.translate key="partials_email_details.leitwegId" languageKey="{language}" extensionName="rkwEvents" /></strong>: {reservation.leitwegId}
+                <br/>
+            </f:if>
             <f:if condition="{reservation.phone}">
                 <strong><postmaster:email.translate key="partials_email_details.phone" languageKey="{language}" extensionName="rkwEvents" /></strong>: {reservation.phone}
                 <br/>
