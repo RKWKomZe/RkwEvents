@@ -782,6 +782,14 @@
 				<source>Cancel register hash</source>
 				<target>Hash für Abmeldelink</target>
 			</trans-unit>
+			<trans-unit id="tx_rkwevents_domain_model_eventreservation.vat_id" approved="yes">
+				<source>VAT ID (or tax number)</source>
+				<target>Umsatzsteuer-ID (oder Steuernummer)</target>
+			</trans-unit>
+			<trans-unit id="tx_rkwevents_domain_model_eventreservation.leitweg_id" approved="yes">
+				<source>Routing ID (Leitweg-ID)</source>
+				<target>Leitweg-ID</target>
+			</trans-unit>
 
 
 			<!--tx_rkwevents_domain_model_eventreservationaddperson -->

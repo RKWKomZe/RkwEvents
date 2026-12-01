@@ -184,6 +184,14 @@
 				<source>Company</source>
 				<target>Firma</target>
 			</trans-unit>
+			<trans-unit id="tx_rkwevents_domain_model_eventreservation.vatId" approved="yes">
+				<source>VAT ID (or tax number)</source>
+				<target>Umsatzsteuer-ID (oder Steuernummer)</target>
+			</trans-unit>
+			<trans-unit id="tx_rkwevents_domain_model_eventreservation.leitwegId" approved="yes">
+				<source>Routing ID (Leitweg-ID)</source>
+				<target>Leitweg-ID</target>
+			</trans-unit>
 			<trans-unit id="tx_rkwevents_domain_model_eventreservation.phone" approved="yes">
                 <source>Phone</source>
                 <target>Telefon</target>
@@ -1567,6 +1575,14 @@
                 <source>Mobile</source>
                 <target>Mobil</target>
             </trans-unit>
+            <trans-unit id="partials_email_details.vatId">
+                <source>VAT ID (or tax number)</source>
+                <target>Umsatzsteuer-ID (oder Steuernummer)</target>
+            </trans-unit>
+            <trans-unit id="partials_email_details.leitwegId">
+                <source>Routing ID (Leitweg-ID)</source>
+                <target>Leitweg-ID</target>
+            </trans-unit>
             <trans-unit id="partials_email_details.participateDinner">
                 <source>Participate in dinner</source>
                 <target>Teilnahme am Imbiss</target>
@@ -1975,6 +1991,14 @@
 			<trans-unit id="tx_rkwevents_validator.company">
 				<source>Company</source>
 				<target>Firma</target>
+			</trans-unit>
+			<trans-unit id="tx_rkwevents_validator.vatId">
+				<source>VAT ID (or tax number)</source>
+				<target>Umsatzsteuer-ID (oder Steuernummer)</target>
+			</trans-unit>
+			<trans-unit id="tx_rkwevents_validator.leitwegId">
+				<source>Routing ID (Leitweg-ID)</source>
+				<target>Leitweg-ID</target>
 			</trans-unit>
 			<trans-unit id="tx_rkwevents_validator.address">
 				<source>Address</source>

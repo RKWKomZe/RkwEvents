@@ -36,6 +36,26 @@
                 {eventReservation.company}
             </td>
         </tr>
+        <f:if condition="{eventReservation.vatId}">
+            <tr>
+                <td>
+                    <f:translate key="tx_rkwevents_domain_model_eventreservation.vatId" />
+                </td>
+                <td>
+                    {eventReservation.vatId}
+                </td>
+            </tr>
+        </f:if>
+        <f:if condition="{eventReservation.leitwegId}">
+            <tr>
+                <td>
+                    <f:translate key="tx_rkwevents_domain_model_eventreservation.leitwegId" />
+                </td>
+                <td>
+                    {eventReservation.leitwegId}
+                </td>
+            </tr>
+        </f:if>
         <tr>
             <td>
                 <f:translate key="tx_rkwevents_domain_model_eventreservation.address" />

@@ -86,6 +86,20 @@ class EventReservation extends \TYPO3\CMS\Extbase\DomainObject\AbstractEntity
     protected $companyRole;
 
     /**
+     * vatId
+     *
+     * @var string
+     */
+    protected $vatId = '';
+
+    /**
+     * leitwegId
+     *
+     * @var string
+     */
+    protected $leitwegId = '';
+
+    /**
      * address
      *
      * @var string
@@ -542,6 +556,48 @@ class EventReservation extends \TYPO3\CMS\Extbase\DomainObject\AbstractEntity
     public function setCompanyRole($companyRole)
     {
         $this->companyRole = $companyRole;
+    }
+
+    /**
+     * Returns the vatId
+     *
+     * @return string $vatId
+     */
+    public function getVatId()
+    {
+        return $this->vatId;
+    }
+
+    /**
+     * Sets the vatId
+     *
+     * @param string $vatId
+     * @return void
+     */
+    public function setVatId($vatId)
+    {
+        $this->vatId = $vatId;
+    }
+
+    /**
+     * Returns the leitwegId
+     *
+     * @return string $leitwegId
+     */
+    public function getLeitwegId()
+    {
+        return $this->leitwegId;
+    }
+
+    /**
+     * Sets the leitwegId
+     *
+     * @param string $leitwegId
+     * @return void
+     */
+    public function setLeitwegId($leitwegId)
+    {
+        $this->leitwegId = $leitwegId;
     }
 
     /**

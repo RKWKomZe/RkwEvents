@@ -86,6 +86,8 @@ class CsvUtility
             'lastName',
             'company',
             'companyRole',
+            'vatId',
+            'leitwegId',
             'address',
             'zip',
             'city',
